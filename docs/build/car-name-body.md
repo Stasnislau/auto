@@ -1,0 +1,9 @@
+# Car nickname and body type
+
+- `Car.name?` (optional nickname). make, model, generation stay real data. `src/domain/carName.ts`: pure `carDisplayName(car)` (nickname trimmed, else "make model") and `carSubtitle(car)` (nickname -> "make model engine", else engine). Used by DashboardHeader (title line), CarPicker (label + sublabel), InspectScreen and ChatScreen subtitles, `buildChatHistory` greeting.
+- Add form: "Nazwa auta (opcjonalnie)" (blank = no nickname) and "Nadwozie" (`BodyTypeField`, shared with the edit form). Body type defaults to the chosen base model's and follows it when the base model changes; the added car keeps the chosen one, specs/engine/fuel come from the base. Name is no longer required (validation code `name` removed).
+- Edit form: nickname field; blank removes it. Rename leaves parts and wear untouched.
+- Tests: `domain/__tests__/carName.test.ts`, new cases in `garageAdd.test.ts`, `garageEdit.test.ts`, `draft.test.ts`. Old add tests "empty name / blank name rejected" and "make = entered name" contradicted the requested behavior and were replaced (name optional, make stays the base's).
+- Mutations (manual): body type dropped, nickname dropped, base nickname inherited, no trim in display name, rename keeps old name, bodyType missing from add request, nickname missing from add request and from edit request: all red (the last one survived first, then got its own test). Inverse (label text change): green.
+- Checks: `npx tsc --noEmit` clean, `npm test` 196 passed.
+- Device (emulator-5556): added "Auto_Mamy" with SUV on the Octavia base; header shows "Auto_Mamy"; drawer dropdown shows the nickname with "Skoda Octavia 2.0 TDI · 90 000 km" under it; inspect screen subtitle shows the nickname. Screens in `~/agent-trash/autofixer-build/name-header.png`, `name-dropdown.png`, `name-3d.png` (list mode). The 3D view was not seen: inspect opened in list mode, then another session switched the shared emulator to `/dev-part`.

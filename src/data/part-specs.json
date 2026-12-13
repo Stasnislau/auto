@@ -1,0 +1,530 @@
+[
+  {
+    "id": "oct3-tdi-engine-oil-service",
+    "carId": "oct3-20tdi",
+    "partKey": "engine-oil-service",
+    "categoryPl": "Olej silnikowy i filtr oleju",
+    "lifespan": {
+      "km": 15000,
+      "months": 12
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      270,
+      390
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-1"
+  },
+  {
+    "id": "oct3-tdi-air-filter",
+    "carId": "oct3-20tdi",
+    "partKey": "air-filter",
+    "categoryPl": "Filtr powietrza",
+    "lifespan": {
+      "km": 30000,
+      "months": 24
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      40,
+      110
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-1"
+  },
+  {
+    "id": "oct3-tdi-cabin-filter",
+    "carId": "oct3-20tdi",
+    "partKey": "cabin-filter",
+    "categoryPl": "Filtr kabinowy",
+    "lifespan": {
+      "km": 15000,
+      "months": 12
+    },
+    "criticality": "comfort",
+    "priceRangePln": [
+      30,
+      120
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-1"
+  },
+  {
+    "id": "oct3-tdi-fuel-filter",
+    "carId": "oct3-20tdi",
+    "partKey": "fuel-filter",
+    "categoryPl": "Filtr paliwa",
+    "lifespan": {
+      "km": 60000,
+      "months": 48
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      65,
+      290
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-paliwa-2"
+  },
+  {
+    "id": "oct3-tdi-brake-pads-front",
+    "carId": "oct3-20tdi",
+    "partKey": "brake-pads-front",
+    "categoryPl": "Klocki hamulcowe przód",
+    "lifespan": {
+      "km": 40000,
+      "months": null
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      90,
+      330
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/hamulce-1"
+  },
+  {
+    "id": "oct3-tdi-brake-discs-front",
+    "carId": "oct3-20tdi",
+    "partKey": "brake-discs-front",
+    "categoryPl": "Tarcze hamulcowe przód",
+    "lifespan": {
+      "km": 90000,
+      "months": null
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      180,
+      600
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/tarcze-hamulcowe-3"
+  },
+  {
+    "id": "oct3-tdi-brake-fluid",
+    "carId": "oct3-20tdi",
+    "partKey": "brake-fluid",
+    "categoryPl": "Płyn hamulcowy",
+    "lifespan": {
+      "km": null,
+      "months": 24
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      25,
+      60
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/plyny-hamulcowe-2"
+  },
+  {
+    "id": "oct3-tdi-timing-belt-kit",
+    "carId": "oct3-20tdi",
+    "partKey": "timing-belt-kit",
+    "categoryPl": "Zestaw rozrządu z pompą wody",
+    "lifespan": {
+      "km": 150000,
+      "months": 60
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      400,
+      1300
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/zestawy-rozrzadow-2"
+  },
+  {
+    "id": "oct3-tdi-shock-front",
+    "carId": "oct3-20tdi",
+    "partKey": "shock-front",
+    "categoryPl": "Amortyzatory przód",
+    "lifespan": {
+      "km": 100000,
+      "months": null
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      110,
+      640
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/amortyzatory-3"
+  },
+  {
+    "id": "oct3-tdi-wipers",
+    "carId": "oct3-20tdi",
+    "partKey": "wipers",
+    "categoryPl": "Pióra wycieraczek",
+    "lifespan": {
+      "km": null,
+      "months": 12
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      40,
+      140
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/wycieraczki-szyb-2"
+  },
+  {
+    "id": "oct3-tdi-tyres",
+    "carId": "oct3-20tdi",
+    "partKey": "tyres",
+    "categoryPl": "Opony",
+    "lifespan": {
+      "km": 45000,
+      "months": 72
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      260,
+      520
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/opony-i-felgi-1"
+  },
+  {
+    "id": "golf7-tsi-engine-oil-service",
+    "carId": "golf7-14tsi",
+    "partKey": "engine-oil-service",
+    "categoryPl": "Olej silnikowy i filtr oleju",
+    "lifespan": {
+      "km": 15000,
+      "months": 12
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      260,
+      370
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-1"
+  },
+  {
+    "id": "golf7-tsi-air-filter",
+    "carId": "golf7-14tsi",
+    "partKey": "air-filter",
+    "categoryPl": "Filtr powietrza",
+    "lifespan": {
+      "km": 30000,
+      "months": 24
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      40,
+      110
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-1"
+  },
+  {
+    "id": "golf7-tsi-cabin-filter",
+    "carId": "golf7-14tsi",
+    "partKey": "cabin-filter",
+    "categoryPl": "Filtr kabinowy",
+    "lifespan": {
+      "km": 15000,
+      "months": 12
+    },
+    "criticality": "comfort",
+    "priceRangePln": [
+      30,
+      120
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-1"
+  },
+  {
+    "id": "golf7-tsi-spark-plugs",
+    "carId": "golf7-14tsi",
+    "partKey": "spark-plugs",
+    "categoryPl": "Świece zapłonowe",
+    "lifespan": {
+      "km": 45000,
+      "months": 60
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      35,
+      210
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/swiece-zaplonowe-3"
+  },
+  {
+    "id": "golf7-tsi-brake-pads-front",
+    "carId": "golf7-14tsi",
+    "partKey": "brake-pads-front",
+    "categoryPl": "Klocki hamulcowe przód",
+    "lifespan": {
+      "km": 40000,
+      "months": null
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      90,
+      300
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/hamulce-1"
+  },
+  {
+    "id": "golf7-tsi-brake-discs-front",
+    "carId": "golf7-14tsi",
+    "partKey": "brake-discs-front",
+    "categoryPl": "Tarcze hamulcowe przód",
+    "lifespan": {
+      "km": 90000,
+      "months": null
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      180,
+      600
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/tarcze-hamulcowe-3"
+  },
+  {
+    "id": "golf7-tsi-brake-fluid",
+    "carId": "golf7-14tsi",
+    "partKey": "brake-fluid",
+    "categoryPl": "Płyn hamulcowy",
+    "lifespan": {
+      "km": null,
+      "months": 24
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      25,
+      60
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/plyny-hamulcowe-2"
+  },
+  {
+    "id": "golf7-tsi-timing-belt-kit",
+    "carId": "golf7-14tsi",
+    "partKey": "timing-belt-kit",
+    "categoryPl": "Zestaw rozrządu z pompą wody",
+    "lifespan": {
+      "km": 150000,
+      "months": 72
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      350,
+      900
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/zestawy-rozrzadow-2"
+  },
+  {
+    "id": "golf7-tsi-battery-12v",
+    "carId": "golf7-14tsi",
+    "partKey": "battery-12v",
+    "categoryPl": "Akumulator 12 V",
+    "lifespan": {
+      "km": null,
+      "months": 60
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      380,
+      620
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/akumulatory-i-ogniwa-2"
+  },
+  {
+    "id": "golf7-tsi-wipers",
+    "carId": "golf7-14tsi",
+    "partKey": "wipers",
+    "categoryPl": "Pióra wycieraczek",
+    "lifespan": {
+      "km": null,
+      "months": 12
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      40,
+      140
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/wycieraczki-szyb-2"
+  },
+  {
+    "id": "golf7-tsi-tyres",
+    "carId": "golf7-14tsi",
+    "partKey": "tyres",
+    "categoryPl": "Opony",
+    "lifespan": {
+      "km": 45000,
+      "months": 72
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      260,
+      520
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/opony-i-felgi-1"
+  },
+  {
+    "id": "chr-18h-engine-oil-service",
+    "carId": "chr-18h",
+    "partKey": "engine-oil-service",
+    "categoryPl": "Olej silnikowy i filtr oleju",
+    "lifespan": {
+      "km": 15000,
+      "months": 12
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      300,
+      480
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-1"
+  },
+  {
+    "id": "chr-18h-air-filter",
+    "carId": "chr-18h",
+    "partKey": "air-filter",
+    "categoryPl": "Filtr powietrza",
+    "lifespan": {
+      "km": 30000,
+      "months": 24
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      40,
+      110
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-1"
+  },
+  {
+    "id": "chr-18h-cabin-filter",
+    "carId": "chr-18h",
+    "partKey": "cabin-filter",
+    "categoryPl": "Filtr kabinowy",
+    "lifespan": {
+      "km": 15000,
+      "months": 12
+    },
+    "criticality": "comfort",
+    "priceRangePln": [
+      30,
+      120
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/filtry-1"
+  },
+  {
+    "id": "chr-18h-spark-plugs",
+    "carId": "chr-18h",
+    "partKey": "spark-plugs",
+    "categoryPl": "Świece zapłonowe",
+    "lifespan": {
+      "km": 60000,
+      "months": 60
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      90,
+      260
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/swiece-zaplonowe-3"
+  },
+  {
+    "id": "chr-18h-brake-pads-front",
+    "carId": "chr-18h",
+    "partKey": "brake-pads-front",
+    "categoryPl": "Klocki hamulcowe przód",
+    "lifespan": {
+      "km": 80000,
+      "months": null
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      90,
+      320
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/hamulce-1"
+  },
+  {
+    "id": "chr-18h-brake-discs-front",
+    "carId": "chr-18h",
+    "partKey": "brake-discs-front",
+    "categoryPl": "Tarcze hamulcowe przód",
+    "lifespan": {
+      "km": 120000,
+      "months": null
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      180,
+      600
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/tarcze-hamulcowe-3"
+  },
+  {
+    "id": "chr-18h-brake-fluid",
+    "carId": "chr-18h",
+    "partKey": "brake-fluid",
+    "categoryPl": "Płyn hamulcowy",
+    "lifespan": {
+      "km": null,
+      "months": 24
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      25,
+      60
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/plyny-hamulcowe-2"
+  },
+  {
+    "id": "chr-18h-battery-12v",
+    "carId": "chr-18h",
+    "partKey": "battery-12v",
+    "categoryPl": "Akumulator 12 V",
+    "lifespan": {
+      "km": 90000,
+      "months": 60
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      350,
+      700
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/akumulatory-i-ogniwa-2"
+  },
+  {
+    "id": "chr-18h-wipers",
+    "carId": "chr-18h",
+    "partKey": "wipers",
+    "categoryPl": "Pióra wycieraczek",
+    "lifespan": {
+      "km": null,
+      "months": 12
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      40,
+      140
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/wycieraczki-szyb-2"
+  },
+  {
+    "id": "chr-18h-tyres",
+    "carId": "chr-18h",
+    "partKey": "tyres",
+    "categoryPl": "Opony",
+    "lifespan": {
+      "km": 40000,
+      "months": 72
+    },
+    "criticality": "critical",
+    "priceRangePln": [
+      260,
+      520
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/opony-i-felgi-1"
+  },
+  {
+    "id": "chr-18h-shock-front",
+    "carId": "chr-18h",
+    "partKey": "shock-front",
+    "categoryPl": "Amortyzatory przód",
+    "lifespan": {
+      "km": 100000,
+      "months": null
+    },
+    "criticality": "important",
+    "priceRangePln": [
+      110,
+      640
+    ],
+    "autofixerCategoryUrl": "https://pl.autofixer.com/czesci-zapasowe/amortyzatory-3"
+  }
+]

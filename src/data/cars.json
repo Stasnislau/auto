@@ -1,0 +1,38 @@
+[
+  {
+    "id": "oct3-20tdi",
+    "make": "Skoda",
+    "model": "Octavia",
+    "generation": "III (5E)",
+    "bodyType": "sedan",
+    "engineLabel": "2.0 TDI",
+    "fuel": "diesel",
+    "firstRegistration": "2015-10-08",
+    "mileageKm": 218400,
+    "mileageAsOf": "2026-12-13"
+  },
+  {
+    "id": "golf7-14tsi",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "generation": "VII (5G)",
+    "bodyType": "hatchback",
+    "engineLabel": "1.4 TSI",
+    "fuel": "petrol",
+    "firstRegistration": "2016-03-14",
+    "mileageKm": 142300,
+    "mileageAsOf": "2026-12-13"
+  },
+  {
+    "id": "chr-18h",
+    "make": "Toyota",
+    "model": "C-HR",
+    "generation": "I (AX10)",
+    "bodyType": "suv",
+    "engineLabel": "1.8 Hybrid",
+    "fuel": "hybrid",
+    "firstRegistration": "2022-03-10",
+    "mileageKm": 52300,
+    "mileageAsOf": "2026-12-13"
+  }
+]

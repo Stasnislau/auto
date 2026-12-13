@@ -1,0 +1,14 @@
+{
+  "engine-oil-service": ["Castrol EDGE 5W-30 LL", "Mobil 1 ESP 5W-30", "Shell Helix Ultra 5W-30", "Liqui Moly Top Tec 4200 5W-30"],
+  "air-filter": ["Mann-Filter", "Bosch", "Mahle", "Filtron"],
+  "cabin-filter": ["Mann-Filter FreciousPlus", "Bosch Aktivkohle", "Mahle LAK", "Filtron K"],
+  "fuel-filter": ["Mann-Filter WK", "Bosch", "Mahle KL", "Filtron PP"],
+  "spark-plugs": ["NGK Laser Iridium", "Bosch Double Iridium", "Denso Iridium Power", "Champion Iridium"],
+  "brake-pads-front": ["Brembo Premium", "ATE Ceramic", "TRW Electric Contact", "Bosch Blue"],
+  "brake-discs-front": ["Brembo Max", "ATE Power Disc", "TRW", "Zimmermann Coat Z"],
+  "brake-fluid": ["Castrol DOT 4", "ATE Super DOT 4", "Motul RBF 600", "Liqui Moly DOT 4"],
+  "tyres": ["Michelin Primacy 4", "Continental PremiumContact 7", "Pirelli Cinturato P7", "Goodyear EfficientGrip"],
+  "wipers": ["Bosch Aerotwin", "Valeo Silencio", "Denso Flat Blade", "Michelin Rainforce"],
+  "shock-front": ["Bilstein B4", "Sachs Advantage", "Monroe OESpectrum", "KYB Excel-G"],
+  "timing-belt-kit": ["Gates PowerGrip", "Contitech", "SKF", "Dayco"]
+}

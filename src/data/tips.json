@@ -1,0 +1,20 @@
+[
+  { "id": "tip-wheels-1", "zone": "wheels", "textPl": "Sprawdzaj ciśnienie w oponach raz w miesiącu, na zimnych oponach." },
+  { "id": "tip-wheels-2", "zone": "wheels", "textPl": "Zmierz bieżnik. Poniżej 3 mm opona gorzej trzyma na mokrym, a minimum prawne to 1,6 mm." },
+  { "id": "tip-brakes-1", "zone": "brakes", "textPl": "Piszczenie albo zgrzyt przy hamowaniu to znak, że klocki są na wykończeniu. Nie czekaj." },
+  { "id": "tip-brakes-2", "zone": "brakes", "textPl": "Płyn hamulcowy chłonie wilgoć, więc wymieniaj go co 2 lata, nawet gdy dużo nie jeździsz." },
+  { "id": "tip-engine-1", "zone": "engine", "textPl": "Raz w miesiącu sprawdź poziom oleju bagnetem, gdy silnik jest zimny i auto stoi na równym." },
+  { "id": "tip-engine-2", "zone": "engine", "textPl": "Pasek rozrządu zwykle nie daje objawów przed zerwaniem. Pilnuj terminu wymiany, nie czekaj na hałas." },
+  { "id": "tip-filters-1", "zone": "filters", "textPl": "Zatęchły zapach z nawiewów to zwykle zapchany filtr kabinowy. Wymienisz go w kilka minut." },
+  { "id": "tip-filters-2", "zone": "filters", "textPl": "Brudny filtr powietrza dławi silnik i podnosi spalanie. Pod światło od razu widać, czy jest zapchany." },
+  { "id": "tip-battery-1", "zone": "battery", "textPl": "Wolniejszy rozruch rano to pierwszy sygnał, że akumulator się kończy. Zbadaj go, zanim stanie." },
+  { "id": "tip-battery-2", "zone": "battery", "textPl": "Częste krótkie dojazdy nie ładują akumulatora do pełna. Raz na jakiś czas jedź dłuższą trasę." },
+  { "id": "tip-wipers-1", "zone": "wipers", "textPl": "Smugi na szybie to znak, że pióra są do wymiany. Zwykle wystarczy rok użytkowania." },
+  { "id": "tip-wipers-2", "zone": "wipers", "textPl": "Zimą unoś wycieraczki znad szyby, gdy auto stoi na mrozie. Guma nie przymarznie." },
+  { "id": "tip-suspension-1", "zone": "suspension", "textPl": "Auto buja się po nierównościach albo stuka na dziurach? Daj sprawdzić amortyzatory." },
+  { "id": "tip-suspension-2", "zone": "suspension", "textPl": "Nierówne zużycie opon często wskazuje na zawieszenie lub geometrię. Warto to sprawdzić razem." },
+  { "id": "tip-generic-1", "zone": null, "textPl": "Zaglądaj do książki serwisowej: terminy wymian liczy się w kilometrach i w miesiącach, wygrywa to, co minie wcześniej." },
+  { "id": "tip-generic-2", "zone": null, "textPl": "Kontrolka na desce to nie ozdoba. Zapisz, co się świeci, i pokaż mechanikowi." },
+  { "id": "tip-generic-3", "zone": null, "textPl": "Przed dłuższą trasą sprawdź opony, olej i płyn do spryskiwaczy. Zajmie ci to pięć minut." },
+  { "id": "tip-generic-4", "zone": null, "textPl": "Zapisuj datę i przebieg przy każdej wymianie. Dzięki temu wiesz, kiedy wypada następna." }
+]

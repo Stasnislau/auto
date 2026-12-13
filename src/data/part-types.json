@@ -1,0 +1,67 @@
+[
+  {
+    "partKey": "tyres",
+    "namePl": "Opony",
+    "zone": "wheels"
+  },
+  {
+    "partKey": "brake-pads-front",
+    "namePl": "Klocki przód",
+    "zone": "brakes"
+  },
+  {
+    "partKey": "brake-discs-front",
+    "namePl": "Tarcze przód",
+    "zone": "brakes"
+  },
+  {
+    "partKey": "brake-fluid",
+    "namePl": "Płyn hamulcowy",
+    "zone": "brakes"
+  },
+  {
+    "partKey": "engine-oil-service",
+    "namePl": "Olej i filtr oleju",
+    "zone": "engine"
+  },
+  {
+    "partKey": "timing-belt-kit",
+    "namePl": "Rozrząd",
+    "zone": "engine"
+  },
+  {
+    "partKey": "spark-plugs",
+    "namePl": "Świece zapłonowe",
+    "zone": "engine"
+  },
+  {
+    "partKey": "battery-12v",
+    "namePl": "Akumulator 12 V",
+    "zone": "battery"
+  },
+  {
+    "partKey": "air-filter",
+    "namePl": "Filtr powietrza",
+    "zone": "filters"
+  },
+  {
+    "partKey": "fuel-filter",
+    "namePl": "Filtr paliwa",
+    "zone": "filters"
+  },
+  {
+    "partKey": "cabin-filter",
+    "namePl": "Filtr kabinowy",
+    "zone": "filters"
+  },
+  {
+    "partKey": "wipers",
+    "namePl": "Wycieraczki",
+    "zone": "wipers"
+  },
+  {
+    "partKey": "shock-front",
+    "namePl": "Amortyzatory przód",
+    "zone": "suspension"
+  }
+]
