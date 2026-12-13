@@ -95,7 +95,7 @@ export function BottomSheet({ sheet, accessibilityLabel, title, children }: Bott
           style={[
             left ? (right ? styles.drawerRight : styles.drawer) : styles.sheet,
             left
-              ? { top: insets.top, paddingTop: space[3], paddingBottom: Math.max(insets.bottom, keyboard) + space[4], [right ? 'paddingRight' : 'paddingLeft']: space[4] + sheetTuning.overbleed }
+              ? { paddingTop: insets.top + space[3],paddingBottom: Math.max(insets.bottom, keyboard) + space[4], [right ? 'paddingRight' : 'paddingLeft']: space[4] + sheetTuning.overbleed }
               : { paddingBottom: insets.bottom + space[4] + sheetTuning.overbleed },
             sheetStyle,
           ]}
